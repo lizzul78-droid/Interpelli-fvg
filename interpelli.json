@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-05T16:05:14",
+ "generato": "2026-12-06T00:46:22",
  "interpelli": [
   {
    "url": "https://itstkennedy.edu.it/pagine/interpello-a-norma-dellom-272026-art-14-c-22---anno-scolastico-20262027--cdc-a026-matematica--09-ore-fino-al-06122026",
@@ -98,20 +98,6 @@
    "nuovo": false,
    "tipo": "interpello",
    "primo_visto": "2026-10-17"
-  },
-  {
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/7875/documento/UDIC842006",
-   "scuola": "Ii - Udine",
-   "comune": "Udine",
-   "provincia": "UD",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "Decreto conferimento incarico a Personale docente interno per lo svolgimento di attività di progettazione e coordinamento nell'ambito del Bando regionale Proget",
-   "ruolo": "Docenti",
-   "scadenza": "2026-12-06",
-   "trovato_in": "Albo Nuvola (lettura automatica)",
-   "nuovo": false,
-   "tipo": "interpello",
-   "primo_visto": "2026-11-21"
   },
   {
    "url": "https://nuvola.madisoft.it/bacheca-digitale/12499/documento/TSIC812008",
@@ -375,7 +361,7 @@
    "ruolo": "Docenti",
    "scadenza": "2026-12-18",
    "trovato_in": "Albo Nuvola (lettura automatica)",
-   "nuovo": true,
+   "nuovo": false,
    "tipo": "interpello",
    "primo_visto": "2026-12-04"
   },
@@ -403,7 +389,7 @@
    "ruolo": "Docenti",
    "scadenza": "2026-12-19",
    "trovato_in": "Albo Nuvola (lettura automatica)",
-   "nuovo": true,
+   "nuovo": false,
    "tipo": "interpello",
    "primo_visto": "2026-12-04"
   },
@@ -417,7 +403,7 @@
    "ruolo": "Docenti",
    "scadenza": "2026-12-19",
    "trovato_in": "Albo Nuvola (lettura automatica)",
-   "nuovo": true,
+   "nuovo": false,
    "tipo": "interpello",
    "primo_visto": "2026-12-04"
   },
