@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T20:39:13",
+ "generato": "2026-12-23T11:37:29",
  "interpelli": [
   {
    "url": "https://itstkennedy.edu.it/pagine/interpello-a-norma-dellart-14-c-22-om-272026---anno-scolastico-20262027--cdc-a042-scienze-e-tecnologie-meccaniche--18-ore-fino-al-02032027-",
@@ -84,34 +84,6 @@
    "nuovo": false,
    "tipo": "interpello",
    "primo_visto": "2026-10-17"
-  },
-  {
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/8002/documento/PNIS01200E",
-   "scuola": "I.S.I.S. \"Mattiussi - Pertini\"",
-   "comune": "Pordenone",
-   "provincia": "PN",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "Interpello Nazionale INTERPELLO A026 SUPPLENZA BREVE AL 30 APRILE 2027",
-   "ruolo": "Docenti",
-   "scadenza": "2027-01-06",
-   "trovato_in": "Albo Nuvola (lettura automatica)",
-   "nuovo": true,
-   "tipo": "interpello",
-   "primo_visto": "2026-12-22"
-  },
-  {
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/8000/documento/PNIS01200E",
-   "scuola": "I.S.I.S. \"Mattiussi - Pertini\"",
-   "comune": "Pordenone",
-   "provincia": "PN",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "Interpello Nazionale INTERPELLO A026 SUPPLENZA BREVE AL 9 GIUGNO 2027",
-   "ruolo": "Docenti",
-   "scadenza": "2027-01-06",
-   "trovato_in": "Albo Nuvola (lettura automatica)",
-   "nuovo": true,
-   "tipo": "interpello",
-   "primo_visto": "2026-12-22"
   }
  ],
  "pagine_interpelli": [
@@ -282,19 +254,6 @@
    "tipo": "candidatura libera"
   },
   {
-   "url": "https://istitutocomprensivopozzuolodelfriuli.edu.it/servizio/invio-mad/",
-   "scuola": "Don Pierluigi Di Piazza",
-   "comune": "Campoformido",
-   "provincia": "UD",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "Interpelli (ex Mad)",
-   "ruolo": "Docenti",
-   "scadenza": null,
-   "trovato_in": "Pagina iniziale",
-   "nuovo": true,
-   "tipo": "candidatura libera"
-  },
-  {
    "url": "https://www.dannunzio-fabiani.it/interpelli/rss.php",
    "scuola": "Gabriele D'Annunzio",
    "comune": "Gorizia",
@@ -304,19 +263,6 @@
    "ruolo": "Docenti",
    "scadenza": null,
    "trovato_in": "interpelli",
-   "nuovo": true,
-   "tipo": "candidatura libera"
-  },
-  {
-   "url": "https://isismattiussipertini.edu.it/servizio/invio-mad/",
-   "scuola": "I.S.I.S. \"Mattiussi - Pertini\"",
-   "comune": "Pordenone",
-   "provincia": "PN",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "Invio Interpelli (ex Mad)",
-   "ruolo": "Docenti",
-   "scadenza": null,
-   "trovato_in": "Pagina iniziale",
    "nuovo": true,
    "tipo": "candidatura libera"
   },
@@ -373,32 +319,6 @@
    "tipo": "candidatura libera"
   },
   {
-   "url": "https://iqbalmasihtrieste.edu.it/servizio/invio-mad/",
-   "scuola": "Ist. Compr. Iqbal Masih",
-   "comune": "Trieste",
-   "provincia": "TS",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "Interpelli (ex Mad)",
-   "ruolo": "Docenti",
-   "scadenza": null,
-   "trovato_in": "Pagina iniziale",
-   "nuovo": true,
-   "tipo": "candidatura libera"
-  },
-  {
-   "url": "https://stelliniudine.edu.it/servizio/interpelli-per-incarichi-e-supplenze-a-s-2026-27/",
-   "scuola": "Liceo Classico \"J. Stellini\" Udine",
-   "comune": "Udine",
-   "provincia": "UD",
-   "regione": "Friuli Venezia Giulia",
-   "titolo": "interpelli per incarichi e supplenze a s 2026 27",
-   "ruolo": "Docenti",
-   "scadenza": null,
-   "trovato_in": "Sitemap del sito",
-   "nuovo": true,
-   "tipo": "candidatura libera"
-  },
-  {
    "url": "https://www.liceomonfalcone.it/post.php?id=7f1de29e6da19d22b51c68001e7e0e54",
    "scuola": "Michelangelo Buonarroti",
    "comune": "Monfalcone",
@@ -414,16 +334,6 @@
  ],
  "albi_esterni": [
   {
-   "scuola": "Don Pierluigi Di Piazza",
-   "comune": "Campoformido",
-   "provincia": "UD",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Nuvola",
-   "etichetta": "Albo Online",
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/UDIC855008/5/IN_PUBBLICAZIONE/0/show",
-   "sito": "https://istitutocomprensivopozzuolodelfriuli.edu.it/"
-  },
-  {
    "scuola": "I.C. Di Lingua Slovena -Gorizia",
    "comune": "Gorizia",
    "provincia": "GO",
@@ -432,16 +342,6 @@
    "etichetta": "Albo online",
    "url": "https://web.spaggiari.eu/sdg2/AlboOnline/GOME0013",
    "sito": "https://www.icgorizia.net/"
-  },
-  {
-   "scuola": "Ic Opicina-Opcine-L.Ins.Slov.",
-   "comune": "Trieste",
-   "provincia": "TS",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Spaggiari",
-   "etichetta": "Albo online",
-   "url": "https://web.spaggiari.eu/sdg/app/default/albo_pretorio.php?sede_codice=TSME0021&referer=https://www.vsopcine.it",
-   "sito": "https://www.vsopcine.it/"
   },
   {
    "scuola": "Ziga Zois-L.Ins.Slovena",
@@ -464,16 +364,6 @@
    "sito": "https://www.icrandaccio.edu.it/"
   },
   {
-   "scuola": "Paschini - Linussio",
-   "comune": "Tolmezzo",
-   "provincia": "UD",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Spaggiari",
-   "etichetta": "https://web.spaggiari.eu/sdg2/Trasparenza?idCategoria=30007",
-   "url": "https://web.spaggiari.eu/sdg2/Trasparenza?idCategoria=30007",
-   "sito": "https://paschinilinussio.edu.it/"
-  },
-  {
    "scuola": "I.S.I.S. \"S. Pertini\" Monfalcone",
    "comune": "Monfalcone",
    "provincia": "GO",
@@ -494,6 +384,36 @@
    "sito": "https://www.liceo-oberdan.edu.it/"
   },
   {
+   "scuola": "Paschini - Linussio",
+   "comune": "Tolmezzo",
+   "provincia": "UD",
+   "regione": "Friuli Venezia Giulia",
+   "provider": "Spaggiari",
+   "etichetta": "https://web.spaggiari.eu/sdg2/Trasparenza?idCategoria=30007",
+   "url": "https://web.spaggiari.eu/sdg2/Trasparenza?idCategoria=30007",
+   "sito": "https://paschinilinussio.edu.it/"
+  },
+  {
+   "scuola": "Ic F.U. Della Torre - L. Verni",
+   "comune": "Farra D'Isonzo",
+   "provincia": "GO",
+   "regione": "Friuli Venezia Giulia",
+   "provider": "Spaggiari",
+   "etichetta": "Albo online",
+   "url": "https://web.spaggiari.eu/sdg2/AlboOnline/GOME0013",
+   "sito": "https://www.icgorizia2.goiss.it/"
+  },
+  {
+   "scuola": "Ic Porcia \"Jacopo Di Porcia\"",
+   "comune": "Porcia",
+   "provincia": "PN",
+   "regione": "Friuli Venezia Giulia",
+   "provider": "Spaggiari",
+   "etichetta": "Visualizza allegato",
+   "url": "https://web.spaggiari.eu/sdg2/Documenti/BachecaCvv/PNME0017/2glpdf8ipd",
+   "sito": "https://www.icporcia.edu.it/"
+  },
+  {
    "scuola": "Cpia 1 Udine",
    "comune": "Udine",
    "provincia": "UD",
@@ -512,16 +432,6 @@
    "etichetta": "Albo online",
    "url": "https://web.spaggiari.eu/sdg2/AlboOnline/pnme0013",
    "sito": "https://www.iczoppola.edu.it/"
-  },
-  {
-   "scuola": "Ist. Compr. Iqbal Masih",
-   "comune": "Trieste",
-   "provincia": "TS",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Nuvola",
-   "etichetta": "",
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/TSIC80200N/7/IN_PUBBLICAZIONE/0/show",
-   "sito": "https://www.iqbalmasihtrieste.edu.it/"
   },
   {
    "scuola": "I.C.Doberdo' In Lingua Slovena",
@@ -624,16 +534,6 @@
    "sito": "https://www.itsdeganutti.edu.it/"
   },
   {
-   "scuola": "I.S.I.S. \"Mattiussi - Pertini\"",
-   "comune": "Pordenone",
-   "provincia": "PN",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Nuvola",
-   "etichetta": "Albo online",
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/PNTD05000E/1/IN_PUBBLICAZIONE/0/show",
-   "sito": "https://isismattiussipertini.edu.it/"
-  },
-  {
    "scuola": "Basiliano - Sedegliano",
    "comune": "Basiliano",
    "provincia": "UD",
@@ -662,16 +562,6 @@
    "etichetta": "Albo online",
    "url": "https://web.spaggiari.eu/sdg2/AlboOnline/UDII0013",
    "sito": "https://www.malignani.ud.it/"
-  },
-  {
-   "scuola": "Isis Nautico T. Di Savoia - L. Galvani",
-   "comune": "Trieste",
-   "provincia": "TS",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Albo esterno",
-   "etichetta": "Vai all’Albo Online",
-   "url": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=80017410327",
-   "sito": "https://www.nauticogalvani.com/"
   },
   {
    "scuola": "\"Celso Macor\"",
@@ -714,6 +604,16 @@
    "sito": "https://www.sibartol.edu.it/"
   },
   {
+   "scuola": "Isis Galilei-Cossar",
+   "comune": "Gorizia",
+   "provincia": "GO",
+   "regione": "Friuli Venezia Giulia",
+   "provider": "Spaggiari",
+   "etichetta": "ALBO ONLINE",
+   "url": "https://web.spaggiari.eu/sdg/app/default/albo_pretorio.php?sede_codice=GOII0002",
+   "sito": "https://www.isisgo.it/"
+  },
+  {
    "scuola": "Liceo Scientifico \"N. Copernico\" Udine",
    "comune": "Udine",
    "provincia": "UD",
@@ -734,16 +634,6 @@
    "sito": "https://www.arteudine.edu.it/"
   },
   {
-   "scuola": "Isis Galilei-Cossar",
-   "comune": "Gorizia",
-   "provincia": "GO",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Spaggiari",
-   "etichetta": "ALBO ONLINE",
-   "url": "https://web.spaggiari.eu/sdg/app/default/albo_pretorio.php?sede_codice=GOII0002",
-   "sito": "https://www.isisgo.it/"
-  },
-  {
    "scuola": "Cervignano",
    "comune": "Cervignano Del Friuli",
    "provincia": "UD",
@@ -752,16 +642,6 @@
    "etichetta": "Uil Albo.pdf",
    "url": "https://gecodoc-argoweb.eu-south-1.portaleargo.it/AWP/SC28135/9b71fd2dc2914a69c1ddf90384a517fed70dd94b38485511a535f478a6334c5d",
    "sito": "https://www.iccervignanodelfriuli.edu.it/"
-  },
-  {
-   "scuola": "Liceo Classico \"J. Stellini\" Udine",
-   "comune": "Udine",
-   "provincia": "UD",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Spaggiari",
-   "etichetta": "Albo online",
-   "url": "https://web.spaggiari.eu/sdg/app/default/albo_pretorio.php?sede_codice=udlg0001&referer=http://www.stelliniudine.edu.it/",
-   "sito": "https://www.stelliniudine.edu.it/"
   },
   {
    "scuola": "Isis \"P.Sarpi\"",
@@ -794,6 +674,16 @@
    "sito": "https://www.bem.goiss.edu.it/"
   },
   {
+   "scuola": "Istituto Istruzione Superiore F. Flora",
+   "comune": "Pordenone",
+   "provincia": "PN",
+   "regione": "Friuli Venezia Giulia",
+   "provider": "Spaggiari",
+   "etichetta": "",
+   "url": "https://web.spaggiari.eu/pvw2/app/default/index.php?cerca=MATEMATICA&categoria=10001&tipo=albo-online&aoo=",
+   "sito": "https://www.istitutoflora.edu.it/"
+  },
+  {
    "scuola": "Gabriele D'Annunzio",
    "comune": "Gorizia",
    "provincia": "GO",
@@ -814,16 +704,6 @@
    "sito": "https://www.liceomonfalcone.it/"
   },
   {
-   "scuola": "Istituto Istruzione Superiore F. Flora",
-   "comune": "Pordenone",
-   "provincia": "PN",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Spaggiari",
-   "etichetta": "",
-   "url": "https://web.spaggiari.eu/pvw2/app/default/index.php?cerca=MATEMATICA&categoria=10001&tipo=albo-online&aoo=",
-   "sito": "https://www.istitutoflora.edu.it/"
-  },
-  {
    "scuola": "A.M. Slomsek-L.Ins.Slovena",
    "comune": "Trieste",
    "provincia": "TS",
@@ -832,16 +712,6 @@
    "etichetta": "Albo online",
    "url": "https://web.spaggiari.eu/sdg/app/default/albo_pretorio.php?sede_codice=TSIM0003",
    "sito": "https://www.slomsek.edu.it/"
-  },
-  {
-   "scuola": "Francesco Petrarca",
-   "comune": "Trieste",
-   "provincia": "TS",
-   "regione": "Friuli Venezia Giulia",
-   "provider": "Nuvola",
-   "etichetta": "Albo online",
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/TSPC02000N/1",
-   "sito": "https://www.liceopetrarcats.edu.it/"
   },
   {
    "scuola": "Isis Carducci - Dante",
@@ -854,5 +724,231 @@
    "sito": "https://www.carduccidante.edu.it/"
   }
  ],
- "non_raggiungibili": []
+ "non_raggiungibili": [
+  {
+   "scuola": "Ist. Compr. Altipiano",
+   "sito": "https://www.icaltipiano.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Ist. Compr. Dante Alighieri",
+   "sito": "https://www.icdantetrieste.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Don Pierluigi Di Piazza",
+   "sito": "https://istitutocomprensivopozzuolodelfriuli.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Jacopo Linussio - Angelo Matiz",
+   "sito": "https://www.iclinussiomatiz.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Palazzolo - Rivignano Teor",
+   "sito": "https://www.6icudine.gov.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Lestizza-Talmassons-Mortegliano-Castions",
+   "sito": "https://iclestizza-talmassons-mortegliano-castions.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Codroipo",
+   "sito": "https://www.iccodroipo.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "M. Gortani - Comeglians",
+   "sito": "https://iccomeglians.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ic Opicina-Opcine-L.Ins.Slov.",
+   "sito": "https://www.vsopcine.it/",
+   "motivo": "non raggiungibile (certificato SSL non valido)"
+  },
+  {
+   "scuola": "Pasian Di Prato",
+   "sito": "https://www.icpasiandiprato.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Val Tagliamento - Ampezzo",
+   "sito": "https://www.icvaltagliamento.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Majano E Forgaria - Buja",
+   "sito": "https://www.6icudine.gov.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Ic S.Vito Al Tagliamen.\"M.Hack\"",
+   "sito": "https://comprensivosanvito.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ic Fontanafredda\"R.L.Montalcini",
+   "sito": "https://www.icfontanafredda.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Don Lorenzo Milani - Aquileia",
+   "sito": "https://icaquileia.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Palmanova - Destra Torre",
+   "sito": "https://www.icpalmatorre.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Istituto Comprensivo Di Faedis",
+   "sito": "https://www.icfaedis.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "G.Carducci - Lignano Sabbiadoro",
+   "sito": "https://www.iclignano.gov.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Trasaghis",
+   "sito": "https://www.ictrasaghis.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Cecilia Deganutti - Latisana",
+   "sito": "https://iclatisana.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ist. Compr. San Giovanni",
+   "sito": "https://www.icsangiovanni.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ii - Udine",
+   "sito": "https://2icudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ist. Compr. Iqbal Masih",
+   "sito": "https://www.iqbalmasihtrieste.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ist. Compr. Valmaura",
+   "sito": "https://www.icvalmaura.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ist. Compr. Leonardo Da Vinci",
+   "sito": "https://icdavinci.goiss.it/",
+   "motivo": "non raggiungibile (certificato SSL non valido)"
+  },
+  {
+   "scuola": "Antonio Coceani - Pavia Di U",
+   "sito": "https://www.icpaviadiudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Tolmezzo",
+   "sito": "https://www.ictolmezzo.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Cpia 1 Pordenone",
+   "sito": "https://www.cpiapordenone.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ist. Comp. Gemona Del Friuli",
+   "sito": "https://www.icgemona.gov.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Ic Dante Alighieri - Marco Polo",
+   "sito": "https://www.icpolodante.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "I.S.I.S. \"Mattiussi - Pertini\"",
+   "sito": "https://isismattiussipertini.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Gonars",
+   "sito": "https://www.icgonars.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Iv - Udine",
+   "sito": "https://4icudine.gov.it/le_scuole/a-zardinicussignacco/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "I. Comprensivo Di Tavagnacco",
+   "sito": "https://www.ictavagnacco.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Tarcento",
+   "sito": "https://www.ictarcento.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Ist. Compr. Tiziana Weiss",
+   "sito": "https://www.ictizianaweiss.gov.it/",
+   "motivo": "non raggiungibile (connessione fallita)"
+  },
+  {
+   "scuola": "Isis Nautico T. Di Savoia - L. Galvani",
+   "sito": "https://www.nauticogalvani.com/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Istituto Comprensivo V- Udine",
+   "sito": "https://5icudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Istituto Superiore \"E.Mattei\" Latisana",
+   "sito": "https://www.isislatisana.it/",
+   "motivo": "non raggiungibile (timeout)"
+  },
+  {
+   "scuola": "Ist. Compr. Rainer Maria Rilke",
+   "sito": "https://www.istduino.wordpress.com/",
+   "motivo": "non raggiungibile (certificato SSL non valido)"
+  },
+  {
+   "scuola": "Liceo Classico \"J. Stellini\" Udine",
+   "sito": "https://www.stelliniudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Vi - Udine",
+   "sito": "https://www.6icudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Iii - Udine",
+   "sito": "https://www.3icudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Istituto Comprensivo I - Udine",
+   "sito": "https://1icudine.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  },
+  {
+   "scuola": "Francesco Petrarca",
+   "sito": "https://www.liceopetrarcats.edu.it/",
+   "motivo": "non raggiungibile (HTTP 403)"
+  }
+ ]
 }
